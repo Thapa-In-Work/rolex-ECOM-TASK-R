@@ -1,6 +1,5 @@
 import { useParams } from 'react-router';
-import Footer from '../components/footer';
-import Header from '../components/header';
+import Layout from '../components/layout';
 import { products } from '../data/products';
 
 function ProductDetails() {
@@ -10,7 +9,7 @@ function ProductDetails() {
 
     return (
         <main>
-        <Header />
+            <Layout>
         <div className="text-white p-4  flex justify-center items-center font-sans m-7">
             
             <div className="grid grid-cols-1 md:grid-cols-2 gap-8 max-w-7xl w-full">
@@ -75,7 +74,7 @@ function ProductDetails() {
             </div>
             
         </div>
-        <Footer />
+        </Layout>
         </main>
     );
 }

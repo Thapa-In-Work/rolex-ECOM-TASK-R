@@ -1,12 +1,11 @@
-import Footer from '../components/footer'
-import Header from '../components/header'
+import Layout from '../components/layout'
 import { Link } from 'react-router'
 import { products } from '../data/products'
 
 function Home() {
     return (
         <main className="min-h-screen bg-white">
-            <Header />
+            <Layout>
 
             <div className="w-full max-w-7xl mx-auto px-4 sm:px-6 py-6 font-sans">
 
@@ -86,9 +85,9 @@ function Home() {
                     </Link>
                 ))}
             </div>
+        </Layout>
 
-            <Footer />
-        </main>
+        </main >
     );
 }
 
